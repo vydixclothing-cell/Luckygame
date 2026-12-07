@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="384" viewBox="0 0 512 384" role="img" aria-label="Game image unavailable">
+    <rect width="512" height="384" fill="#1a1a1b"/>
+    <g fill="none" stroke="#f7931e" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+        <rect x="166" y="146" width="180" height="104" rx="38"/>
+        <path d="M214 180v36M196 198h36"/>
+        <circle cx="298" cy="188" r="10" fill="#f7931e" stroke="none"/>
+        <circle cx="324" cy="212" r="10" fill="#f7931e" stroke="none"/>
+    </g>
+    <text x="256" y="300" fill="#888888" font-family="Segoe UI, Arial, sans-serif" font-size="20" text-anchor="middle" letter-spacing="2">LUCKY GAME</text>
+</svg>

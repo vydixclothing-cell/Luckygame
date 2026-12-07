@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found - Lucky Game</title>
+    <meta name="description" content="This page is not available. Browse 2,000+ free online games on Lucky Game instead.">
+    <meta name="robots" content="noindex, follow">
+    <meta name="author" content="Lucky Game">
+    <meta name="theme-color" content="#0a0a0b">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="stylesheet" href="style.css?v=4">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="theme.js?v=4" defer></script>
+    <script>
+      try {
+        if (localStorage.getItem('theme') === 'light') {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      } catch (e) {}
+    </script>
+</head>
+<body>
+    <div class="simple-page-container">
+        <header class="back-header">
+            <a href="index.html" class="back-btn">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i>
+                <span>BACK TO HOME</span>
+            </a>
+            <nav class="page-nav" aria-label="Main pages">
+                <a href="index.html">Games</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button type="button" class="theme-toggle" aria-label="Toggle dark and light theme">
+                <div class="toggle-dot"></div>
+            </button>
+        </header>
+
+        <main class="simple-page-content content-page">
+            <section class="content-hero">
+                <span class="eyebrow"><i class="fas fa-dice" aria-hidden="true"></i> 404</span>
+                <h1>That page rolled away</h1>
+                <p class="lead">
+                    The page you were looking for is not here. It may have moved, or the game link may be out
+                    of date. Your next favourite game is still one click away.
+                </p>
+                <div class="hero-actions">
+                    <a href="index.html" class="btn-primary">
+                        <i class="fas fa-gamepad" aria-hidden="true"></i> Browse all games
+                    </a>
+                    <a href="contact.html" class="btn-secondary">
+                        <i class="fas fa-envelope" aria-hidden="true"></i> Report a broken link
+                    </a>
+                </div>
+            </section>
+
+            <section class="content-card">
+                <h2>Try one of these categories</h2>
+                <div class="category-grid">
+                    <a class="category-tile" href="index.html?category=Action"><strong>Action games</strong><span>Fast reflex challenges.</span></a>
+                    <a class="category-tile" href="index.html?category=Racing"><strong>Racing games</strong><span>Speed, drift and wins.</span></a>
+                    <a class="category-tile" href="index.html?category=Puzzle"><strong>Puzzle games</strong><span>Logic, match and brain teasers.</span></a>
+                    <a class="category-tile" href="index.html?category=Adventure"><strong>Adventure games</strong><span>Quests and escapes.</span></a>
+                    <a class="category-tile" href="index.html?category=Sports"><strong>Sports games</strong><span>Football, golf and more.</span></a>
+                    <a class="category-tile" href="index.html?category=Arcade"><strong>Arcade games</strong><span>Quick-score classics.</span></a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer" style="margin-top: 38px;">
+            <div class="footer-left">
+                &copy; 2026 <span>Lucky Game</span>. All rights reserved.
+            </div>
+            <nav class="page-footer-links" aria-label="Footer">
+                <a href="index.html">All Games</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="terms.html">Terms</a>
+            </nav>
+        </footer>
+    </div>
+</body>
+</html>
